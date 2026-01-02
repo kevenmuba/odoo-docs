@@ -127,3 +127,12 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Logs
+*.log
+
+# VS Code workspace files
+.vscode/
+
+# Virtual environment (if inside tutorials, unlikely)
+venv/
